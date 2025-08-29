@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-29T14:03:54 IST" name="AmazonTestSuite" finished-at="2025-08-29T14:04:15 IST" duration-ms="20951">
+    <groups>
+    </groups>
+    <test started-at="2025-08-29T14:03:54 IST" name="Amazon" finished-at="2025-08-29T14:04:15 IST" duration-ms="20951">
+      <class name="packagename.FlipkartProjectMaven.TestCase2_LoginWithInvalidCredentials">
+        <test-method signature="InvalidCredentials()[pri:0, instance:packagename.FlipkartProjectMaven.TestCase2_LoginWithInvalidCredentials@78691363]" started-at="2025-08-29T14:04:02 IST" name="InvalidCredentials" finished-at="2025-08-29T14:04:15 IST" duration-ms="13186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- InvalidCredentials -->
+      </class> <!-- packagename.FlipkartProjectMaven.TestCase2_LoginWithInvalidCredentials -->
+      <class name="packagename.FlipkartProjectMaven.TestCase1_LoginWithValidCredentials">
+        <test-method signature="LoginWithValidCredentials()[pri:0, instance:packagename.FlipkartProjectMaven.TestCase1_LoginWithValidCredentials@71d44a3]" started-at="2025-08-29T14:03:54 IST" name="LoginWithValidCredentials" finished-at="2025-08-29T14:04:02 IST" duration-ms="7705" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginWithValidCredentials -->
+      </class> <!-- packagename.FlipkartProjectMaven.TestCase1_LoginWithValidCredentials -->
+    </test> <!-- Amazon -->
+  </suite> <!-- AmazonTestSuite -->
+</testng-results>
